@@ -1,6 +1,6 @@
 import { certifications, type Certification } from '@/config/certifications';
 import { IconArrowUpRight } from '@tabler/icons-react';
-import Reveal from '../ui/reveal';
+import Reveal from '@components/ui/reveal';
 
 export default function Certifications() {
     const sorted = [...certifications].sort((a, b) => {
@@ -11,7 +11,7 @@ export default function Certifications() {
     return (
         <section
             id="certifications"
-            className="frame-container frame-mirrored container mx-auto py-24 px-4 md:px-0"
+            className="frame-container frame-mirrored container mx-auto py-24 px-4 md:px-0 scroll-mt-20"
         >
             <div className="panel-header">
                 <div className="notch-title">

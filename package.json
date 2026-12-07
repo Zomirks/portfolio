@@ -8,7 +8,7 @@
         "build": "next build",
         "start": "next start",
         "lint": "eslint",
-        "type-check": "tsc --noEmit",
+        "type-check": "next typegen && tsc --noEmit",
         "format": "prettier --write .",
         "format:check": "prettier --check .",
         "validate": "pnpm lint && pnpm type-check && pnpm format:check",
@@ -17,7 +17,7 @@
         "test:ui": "vitest --ui",
         "coverage": "vitest run --coverage"
     },
-    "packageManager": "pnpm@11.2.2",
+    "packageManager": "pnpm@12.26.0",
     "dependencies": {
         "@tabler/icons-react": "^3.41.1",
         "@vercel/analytics": "^2.0.1",
@@ -54,7 +54,7 @@
         "vitest": "^4.1.7"
     },
     "engines": {
-        "pnpm": ">=10"
+        "pnpm": ">=12"
     },
     "lint-staged": {
         "*.{ts,tsx,js,mjs,json,css,md}": "prettier --write",
