@@ -31,6 +31,11 @@ interface DotPatternProps extends React.SVGProps<SVGSVGElement> {
     [key: string]: unknown;
 }
 
+function pseudoRandom(index: number, seed: number) {
+    const value = Math.sin(index * 12.9898 + seed * 78.233) * 43758.5453;
+    return value - Math.floor(value);
+}
+
 /**
  * DotPattern Component
  *
@@ -100,8 +105,8 @@ export function DotPattern({
             return {
                 x: col * width + cx + x,
                 y: row * height + cy + y,
-                delay: Math.random() * 5,
-                duration: Math.random() * 3 + 2,
+                delay: pseudoRandom(i, 1) * 5,
+                duration: pseudoRandom(i, 2) * 3 + 2,
             };
         }
     );
