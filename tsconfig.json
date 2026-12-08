@@ -9,8 +9,8 @@
         "esModuleInterop": true,
         "module": "esnext",
         "moduleResolution": "bundler",
-        "noUnusedLocals": true,
-        "noUnusedParameters": true,
+        "noUnusedLocals": false, // Checked with eslint
+        "noUnusedParameters": false, // Checked with eslint
         "allowUnusedLabels": false,
         "allowUnreachableCode": false,
         "noUncheckedSideEffectImports": true,

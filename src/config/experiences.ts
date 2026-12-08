@@ -2,7 +2,7 @@ export type YearMonth = `${number}-${number}`;
 
 export type Experience = {
     title: string;
-    type: 'CDI' | 'CDD' | 'Alternance' | 'Stage';
+    type: 'Freelance' | 'CDI' | 'CDD' | 'Alternance' | 'Stage';
     company: string;
     location?: string;
     link?: string;
@@ -23,12 +23,12 @@ export const experiences: Experience[] = [
         startDate: '2017-04',
         endDate: '2017-06',
         description:
-            "Réalisation d'un back-office pour une chaîne d'hôtels, leur permettant de mettre à disposition leur salle de sport pour les non clients de l'hôtel.",
+            "Back-office pour une chaîne d'hôtels, qui ouvrait sa salle de sport aux personnes extérieures à l'hôtel.",
         highlights: [
-            'Utilisation de requêtes API (en Javascript) afin de développer les différents modules de ce back-office',
-            'Développement en utilisant la méthode MVC(Modèle/Vue/Controller)',
+            "Modules du back-office développés en JavaScript, à partir d'appels à une API REST",
+            'Architecture MVC (Modèle, Vue, Contrôleur)',
         ],
-        stacks: ['API REST', 'Git', 'HTML', 'CSS', 'SASS', 'Bootstrap', 'Javascript'],
+        stacks: ['API REST', 'Git', 'HTML', 'CSS', 'SASS', 'Bootstrap', 'JavaScript'],
     },
     {
         title: 'Développeur Web',
@@ -38,13 +38,15 @@ export const experiences: Experience[] = [
         link: 'https://www.animaweb.fr/',
         startDate: '2017-09',
         endDate: '2018-08',
+        description:
+            "Licence professionnelle en alternance : mes premiers sites mis en ligne, sur WordPress et sur le CMS maison de l'agence.",
         highlights: [
-            'Développement de multiples sites vitrines sur WordPress (en développant le thème sur-mesure)',
-            'Mise à jour de divers sites WordPress existants',
-            'Développement de divers sites vitrines sur un CMS Maison sur le framework CakePHP',
-            "Rédaction de cahier de formation à destination du client final pour l'aider à la prise en main de son site",
+            'Sites vitrines WordPress avec des thèmes développés sur mesure',
+            'Mises à jour et évolutions de sites WordPress existants',
+            "Sites sur le CMS maison de l'agence, développé en CakePHP",
+            'Cahiers de formation pour aider les clients à prendre en main leur site',
         ],
-        stacks: ['WordPress', 'PHP', 'HTML', 'CSS', 'SASS', 'Bootstrap', 'Javascript', 'CakePHP'],
+        stacks: ['WordPress', 'PHP', 'CakePHP', 'HTML', 'CSS', 'SASS', 'Bootstrap', 'JavaScript'],
     },
     {
         title: 'Développeur Web',
@@ -54,28 +56,53 @@ export const experiences: Experience[] = [
         link: 'https://www.animaweb.fr/',
         startDate: '2018-09',
         endDate: '2024-08',
+        description:
+            'Agence web à Strasbourg, où chaque développeur menait ses projets seul, du premier échange avec le client à la maintenance.',
         highlights: [
-            "Conception et développement complet d'un ERP interne(migration de CakePHP vers Laravel), utilisé quotidiennement par l'équipe pour piloter la gestion de l'entreprise comprenant analyse du besoin, architecture, back-end et front-end.",
-            'Développement de sites web et e-commerce sur-mesure (WordPress / WooCommerce), sans page builder, de la maquette à la mise en production.',
-            'Intégration front-end custom (HTML, CSS, JavaScript) pixel-perfect à partir de maquettes.',
-            'Optimisation des performances web : scores Lighthouse 90+ (Performance, Accessibilité, Bonnes pratiques).',
-            'Gestion de projets en pleine autonomie : analyse, développement, livraison, maintenance et support technique client.',
-            'Création de visuels graphiques pour les supports clients et les réseaux sociaux.',
-            'Montée en compétences continue (formations Laravel & WooCommerce).',
+            "ERP interne conçu et développé seul (besoins, base de données, back-end et front-end), utilisé chaque jour par l'équipe, puis migré de CakePHP vers Laravel alors qu'il était en production",
+            'Une trentaine de sites WordPress et WooCommerce sur mesure, sans page builder, de la maquette à la mise en production',
+            'Boutiques sur le CMS e-commerce maison (CakePHP) : modules spécifiques par client et migration du back-office vers la v2',
+            '2 boutiques PrestaShop 1.7 livrées clés en main',
+            "Migration des sites de l'agence de PHP 5 vers PHP 7, lors d'un changement de serveur",
+            'Scores Lighthouse de 90+ en Performance, Accessibilité, Bonnes pratiques et SEO à la mise en ligne',
+            'Projets menés seul de A à Z, en lien direct avec les clients : analyse du besoin, livraison, maintenance et support',
+            'Création de visuels pour les clients : réseaux sociaux, sites et print (cartes de visite)',
+            'Formations Laravel et WooCommerce suivies dans le cadre du poste',
         ],
         stacks: [
+            'PHP',
             'Laravel',
-            'Javascript',
+            'CakePHP',
+            'JavaScript',
+            'MySQL',
             'WordPress',
             'WooCommerce',
-            'PHP',
-            'GIT',
-            'Vite.js',
+            'PrestaShop',
+            'Git',
+            'GitLab',
             'HTML',
             'CSS',
             'Bootstrap',
-            'CakePHP',
-            'SQL',
+            'Vite.js',
         ],
+    },
+    {
+        title: 'Développeur Fullstack Freelance',
+        type: 'Freelance',
+        company: 'Cyril Fischer EI',
+        location: 'Strasbourg',
+        startDate: '2026-05',
+        description:
+            "Applications web, sites et supports de communication pour les indépendants et les entreprises, et renfort d'équipes de développement.",
+        highlights: [
+            'Applications web sur mesure : back-offices, outils métier et API (Laravel, React, TypeScript, Next.js)',
+            "Renfort d'équipes de développement sur des projets Laravel ou React, sur place ou à distance",
+            'Sites vitrines et boutiques en ligne sur mesure (WordPress et WooCommerce)',
+            'Visuels pour les réseaux sociaux, cartes de visite et flyers',
+            'Création et optimisation de fiches Google et de comptes réseaux sociaux professionnels (Facebook, Instagram)',
+            'Signatures mail HTML',
+            'Hébergement, nom de domaine et maintenance des sites',
+        ],
+        stacks: ['Laravel', 'React', 'TypeScript', 'Next.js', 'PHP', 'WordPress', 'WooCommerce'],
     },
 ];
