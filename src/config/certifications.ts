@@ -12,7 +12,7 @@ export const certifications: Certification[] = [
     {
         school: 'Lycée André Maurois',
         location: 'Bischwiller',
-        name: 'Baccalauréat Economique et Social - option Mathématiques',
+        name: 'Baccalauréat Économique et Social - option Mathématiques',
         startYear: 2015,
     },
     {
@@ -25,8 +25,8 @@ export const certifications: Certification[] = [
     {
         school: 'IUT',
         location: 'Haguenau',
-        name: "Licence professionnelle TAIS(Techniques et Activités de l'Image et du Son) - parcours Développement Web",
-        description: 'Licence effectuée en Alternance',
+        name: "Licence professionnelle TAIS (Techniques et Activités de l'Image et du Son) - parcours Développement Web",
+        description: 'En alternance chez Animaweb',
         startYear: 2017,
         endYear: 2018,
     },

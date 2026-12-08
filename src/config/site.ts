@@ -4,7 +4,7 @@ export const siteConfig = {
     name: 'Cyril Fischer',
     job: 'Développeur Fullstack',
     description:
-        "Développeur avec 7+ ans d'expérience web, spécialisé en Laravel, React, TypeScript & Next.js. Interfaces performantes, accessibles et pensées pour la production.",
+        "Développeur web depuis 2017, en PHP et JavaScript. J'ai passé 7 ans en agence web, et je développe aujourd'hui mes applications avec Laravel, React et Next.js.",
     location: 'Strasbourg, Alsace, France',
     url: 'https://www.cyril-fischer.com',
     cv: {
@@ -29,13 +29,24 @@ export const siteConfig = {
         },
     ],
     bio: [
-        "Développeur avec 7+ ans d'expérience web, j'ai développé de multiples sites vitrines & e-commerce réalisés sur-mesure pour répondre aux besoins des clients.",
-        "Après plusieurs années sur des projets principalement axés PHP & Javascript, je me spécialise aujourd'hui sur une stack moderne avec Laravel / React / TypeScript ou encore Next.js, que je mets en pratique sur des projets concrets.",
+        "Pendant 7 ans chez Animaweb, une agence web, j'ai conçu seul l'ERP interne de l'agence en CakePHP, puis je l'ai migré vers Laravel alors qu'il était en production. J'y ai aussi livré une trentaine de sites WordPress et WooCommerce sur mesure, des boutiques sur notre CMS e-commerce maison ainsi que 2 boutiques PrestaShop.",
+        "Depuis 2025, je développe mes propres applications en React, TypeScript et Next.js, ou en Laravel avec Inertia, avec des tests unitaires et un déploiement automatique. Je cherche maintenant à faire évoluer une application sur la durée, au sein d'une équipe de développement.",
     ],
-    skills: ['Laravel', 'React', 'TypeScript', 'Next.js', 'PHP', 'HTML', 'JavaScript', 'WordPress'],
+    skills: [
+        'PHP',
+        'Laravel',
+        'React',
+        'TypeScript',
+        'Next.js',
+        'JavaScript',
+        'MySQL',
+        'PostgreSQL',
+        'WordPress',
+        'WooCommerce',
+    ],
     languages: [
-        { name: 'Français', level: 'Langue Maternelle' },
+        { name: 'Français', level: 'Langue maternelle' },
         { name: 'Anglais', level: 'Professionnel' },
-        { name: 'Allemand', level: 'Débutant' },
+        { name: 'Allemand', level: 'Bases' },
     ],
 } as const;
