@@ -28,7 +28,7 @@ export default function Error({
             <p className="text-2xl mt-10">Une erreur est survenue</p>
 
             {error.digest && (
-                <p className="mt-4 text-sm text-foreground/50">Code : {error.digest}</p>
+                <p className="mt-4 text-sm text-foreground-muted">Code : {error.digest}</p>
             )}
 
             <div className="mt-8 flex gap-4">

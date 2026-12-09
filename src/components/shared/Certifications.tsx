@@ -56,7 +56,7 @@ export default function Certifications() {
                                                 {cert.location && <>, {cert.location}</>}
                                             </p>
                                             {cert.description && (
-                                                <p className="font-fraunces italic text-foreground-subtle pt-1 leading-relaxed">
+                                                <p className="font-fraunces italic text-foreground-muted pt-1 leading-relaxed">
                                                     {cert.description}
                                                 </p>
                                             )}

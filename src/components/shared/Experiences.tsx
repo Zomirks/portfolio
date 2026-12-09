@@ -68,7 +68,7 @@ export default function Experiences() {
                             )}
 
                             {exp.highlights && (
-                                <ul className="mt-4 grid list-disc gap-x-10 gap-y-2 pl-5 leading-relaxed marker:text-foreground-subtle">
+                                <ul className="mt-4 grid list-disc gap-x-10 gap-y-2 pl-5 leading-relaxed marker:text-foreground-muted">
                                     {exp.highlights.map((highlight) => (
                                         <li key={highlight}>{highlight}</li>
                                     ))}

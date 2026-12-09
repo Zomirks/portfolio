@@ -3,7 +3,7 @@ import { siteConfig } from '@/config/site';
 export default function LanguageList() {
     return (
         <div className="pt-5 border-t border-line">
-            <p className="text-xs uppercase tracking-widest text-foreground-subtle mb-3 text-center md:text-start">
+            <p className="text-xs uppercase tracking-widest text-foreground-muted mb-3 text-center md:text-start">
                 Langues
             </p>
             <ul className="flex flex-wrap justify-center md:justify-start gap-2">

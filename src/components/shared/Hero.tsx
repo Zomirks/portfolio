@@ -22,7 +22,7 @@ export default function Hero() {
                             </span>
                         </h1>
 
-                        <p className="mx-auto max-w-2xl text-lg sm:text-xl text-foreground/80">
+                        <p className="mx-auto max-w-2xl text-lg sm:text-xl text-foreground">
                             {siteConfig.description}
                         </p>
 

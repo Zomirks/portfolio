@@ -18,8 +18,9 @@
 
 :root {
     --background: #1a1818;
-    --surface: #252222;
+    --surface: #2a2626;
     --foreground: #e8e6e6;
+    --foreground-muted: #9a9494;
     --line: color-mix(in oklab, var(--foreground) 12%, transparent);
     --line-strong: color-mix(in oklab, var(--foreground) 24%, transparent);
     --radius: 16px;
