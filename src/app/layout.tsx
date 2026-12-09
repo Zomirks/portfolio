@@ -8,6 +8,7 @@ import './globals.css';
 
 const fraunces = Fraunces({
     variable: '--font-fraunces',
+    style: ['normal', 'italic'],
     subsets: ['latin'],
 });
 
