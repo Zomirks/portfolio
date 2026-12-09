@@ -11,6 +11,8 @@
     --color-foreground-muted: var(--foreground-muted);
     --color-line: var(--line);
     --color-line-strong: var(--line-strong);
+    --color-focus: var(--focus);
+    --color-danger: var(--danger);
     --font-fraunces: var(--font-fraunces);
     --font-inter: var(--font-inter);
     --font-caveat: var(--font-caveat);
@@ -23,6 +25,8 @@
     --foreground-muted: #9a9494;
     --line: color-mix(in oklab, var(--foreground) 12%, transparent);
     --line-strong: color-mix(in oklab, var(--foreground) 24%, transparent);
+    --focus: var(--foreground);
+    --danger: #f87171;
     --radius: 16px;
 }
 
