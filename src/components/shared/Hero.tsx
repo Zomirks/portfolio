@@ -22,7 +22,7 @@ export default function Hero() {
                             </span>
                         </h1>
 
-                        <p className="mx-auto max-w-2xl text-lg sm:text-xl text-foreground/80">
+                        <p className="mx-auto max-w-2xl text-lg sm:text-xl text-foreground">
                             {siteConfig.description}
                         </p>
 
@@ -31,7 +31,7 @@ export default function Hero() {
                             download
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="mt-8 inline-flex items-center gap-2 px-5 py-2.5 rounded-md border border-foreground/20 hover:bg-foreground hover:text-background transition-colors"
+                            className="mt-8 inline-flex items-center gap-2 px-5 py-2.5 rounded-md border border-line-strong hover:bg-foreground hover:text-background transition-colors"
                         >
                             <IconDownload size={20} />
                             {siteConfig.cv.label}

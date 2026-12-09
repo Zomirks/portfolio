@@ -9,31 +9,25 @@
     --color-surface: var(--surface);
     --color-foreground: var(--foreground);
     --color-foreground-muted: var(--foreground-muted);
-    --color-foreground-subtle: var(--foreground-subtle);
+    --color-line: var(--line);
+    --color-line-strong: var(--line-strong);
+    --color-focus: var(--focus);
+    --color-danger: var(--danger);
     --font-fraunces: var(--font-fraunces);
     --font-inter: var(--font-inter);
     --font-caveat: var(--font-caveat);
-    --animate-blink-cursor: blink-cursor 1.2s step-end infinite;
-    --radius: 16px;
-
-    @keyframes blink-cursor {
-        0%,
-        49% {
-            opacity: 1;
-        }
-        50%,
-        100% {
-            opacity: 0;
-        }
-    }
 }
 
 :root {
     --background: #1a1818;
-    --surface: #252222;
+    --surface: #2a2626;
     --foreground: #e8e6e6;
-    --foreground-muted: #8a8585;
-    --foreground-subtle: #6b6565;
+    --foreground-muted: #9a9494;
+    --line: color-mix(in oklab, var(--foreground) 12%, transparent);
+    --line-strong: color-mix(in oklab, var(--foreground) 24%, transparent);
+    --focus: var(--foreground);
+    --danger: #f87171;
+    --radius: 16px;
 }
 
 @layer base {

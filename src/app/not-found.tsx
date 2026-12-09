@@ -26,12 +26,12 @@ export default function NotFound() {
             <p className="text-2xl mt-10">
                 Page <span className="sr-only">non</span>
                 <span className="relative inline-block align-baseline" aria-hidden="true">
-                    <span className="font-caveat text-red-500 text-3xl leading-none">x</span>
-                    <span className="absolute left-7 -top-7 -rotate-9 font-caveat text-red-500 text-3xl leading-none whitespace-nowrap">
+                    <span className="font-caveat text-danger text-3xl leading-none">x</span>
+                    <span className="absolute left-7 -top-7 -rotate-9 font-caveat text-danger text-3xl leading-none whitespace-nowrap">
                         non
                     </span>
                     <svg
-                        className="absolute -top-3 left-0.5 text-red-500 pointer-events-none"
+                        className="absolute -top-3 left-0.5 text-danger pointer-events-none"
                         width="28"
                         height="28"
                         viewBox="0 0 28 28"
@@ -50,7 +50,7 @@ export default function NotFound() {
 
             <Link
                 href="/"
-                className="mt-8 inline-flex items-center gap-2 px-5 py-2.5 rounded-md border border-foreground/20 hover:bg-foreground hover:text-background transition-colors"
+                className="mt-8 inline-flex items-center gap-2 px-5 py-2.5 rounded-md border border-line-strong hover:bg-foreground hover:text-background transition-colors"
             >
                 Retourner à l&apos;accueil
             </Link>

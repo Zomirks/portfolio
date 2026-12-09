@@ -1,4 +1,4 @@
-export type Certification = {
+export type Formation = {
     school: string;
     location?: string;
     name: string;
@@ -8,7 +8,7 @@ export type Certification = {
     endYear?: number;
 };
 
-export const certifications: Certification[] = [
+export const formations: Formation[] = [
     {
         school: 'Lycée André Maurois',
         location: 'Bischwiller',

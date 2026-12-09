@@ -28,7 +28,7 @@ export default function Error({
             <p className="text-2xl mt-10">Une erreur est survenue</p>
 
             {error.digest && (
-                <p className="mt-4 text-sm text-foreground/50">Code : {error.digest}</p>
+                <p className="mt-4 text-sm text-foreground-muted">Code : {error.digest}</p>
             )}
 
             <div className="mt-8 flex gap-4">
@@ -40,7 +40,7 @@ export default function Error({
                 </button>
                 <Link
                     href="/"
-                    className="inline-flex items-center gap-2 rounded-md border border-foreground/20 px-5 py-2.5 transition-colors hover:bg-foreground hover:text-background"
+                    className="inline-flex items-center gap-2 rounded-md border border-line-strong px-5 py-2.5 transition-colors hover:bg-foreground hover:text-background"
                 >
                     Retourner à l&apos;accueil
                 </Link>
