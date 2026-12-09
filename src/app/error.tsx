@@ -40,7 +40,7 @@ export default function Error({
                 </button>
                 <Link
                     href="/"
-                    className="inline-flex items-center gap-2 rounded-md border border-foreground/20 px-5 py-2.5 transition-colors hover:bg-foreground hover:text-background"
+                    className="inline-flex items-center gap-2 rounded-md border border-line-strong px-5 py-2.5 transition-colors hover:bg-foreground hover:text-background"
                 >
                     Retourner à l&apos;accueil
                 </Link>

@@ -22,7 +22,7 @@ export default function Certifications() {
 
             <div className="inner-panel">
                 <div className="panel-content">
-                    <ul className="divide-y divide-foreground-subtle/30">
+                    <ul className="divide-y divide-line">
                         {sorted.map((cert: Certification, i) => {
                             const Wrapper = cert.link ? 'a' : 'div';
                             const wrapperProps = cert.link

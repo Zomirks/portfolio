@@ -9,7 +9,8 @@
     --color-surface: var(--surface);
     --color-foreground: var(--foreground);
     --color-foreground-muted: var(--foreground-muted);
-    --color-foreground-subtle: var(--foreground-subtle);
+    --color-line: var(--line);
+    --color-line-strong: var(--line-strong);
     --font-fraunces: var(--font-fraunces);
     --font-inter: var(--font-inter);
     --font-caveat: var(--font-caveat);
@@ -19,6 +20,8 @@
     --background: #1a1818;
     --surface: #252222;
     --foreground: #e8e6e6;
+    --line: color-mix(in oklab, var(--foreground) 12%, transparent);
+    --line-strong: color-mix(in oklab, var(--foreground) 24%, transparent);
     --radius: 16px;
 }
 

@@ -12,7 +12,7 @@ export default function Experiences() {
         <section id="experiences" className="container mx-auto px-10 py-24 scroll-mt-20">
             <h3 className="section-title text-center sm:text-left">Expériences Professionnelles</h3>
 
-            <ul className="relative mt-10 space-y-14 border-l border-foreground-subtle/25 pl-6 md:mt-14 md:space-y-20 md:pl-12">
+            <ul className="relative mt-10 space-y-14 border-l border-line pl-6 md:mt-14 md:space-y-20 md:pl-12">
                 {sorted.map((exp: Experience, i) => {
                     const duration = getDuration(exp.startDate, exp.endDate);
 
@@ -25,7 +25,7 @@ export default function Experiences() {
                         >
                             <span
                                 aria-hidden
-                                className="absolute top-[0.6rem] -left-6 h-px w-3 bg-foreground-subtle/60 md:-left-12 md:w-6"
+                                className="absolute top-[0.6rem] -left-6 h-px w-3 bg-line-strong md:-left-12 md:w-6"
                             />
 
                             <p className="font-fraunces text-sm italic leading-[1.15] text-foreground-muted tabular-nums">
@@ -37,7 +37,7 @@ export default function Experiences() {
                                 <h4 className="font-inter text-xl leading-snug md:text-2xl">
                                     {exp.title}
                                 </h4>
-                                <span className="rounded-sm border border-foreground-subtle/40 px-2 py-0.5 text-xs tracking-wider text-foreground-muted uppercase">
+                                <span className="rounded-sm border border-line-strong px-2 py-0.5 text-xs tracking-wider text-foreground-muted uppercase">
                                     {exp.type}
                                 </span>
                             </div>
@@ -80,7 +80,7 @@ export default function Experiences() {
                                     {exp.stacks.map((stack) => (
                                         <li
                                             key={stack}
-                                            className="rounded-sm border border-foreground-subtle/30 px-2.5 py-1 text-sm text-foreground-muted"
+                                            className="rounded-sm border border-line px-2.5 py-1 text-sm text-foreground-muted"
                                         >
                                             {stack}
                                         </li>
