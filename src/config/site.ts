@@ -18,7 +18,7 @@ export const siteConfig = {
     nav: [
         { label: 'À propos', href: '#about' },
         { label: 'Expériences', href: '#experiences' },
-        { label: 'Certifications', href: '#certifications' },
+        { label: 'Formations', href: '#formations' },
     ],
     socials: [
         { label: 'Github', href: 'https://github.com/Zomirks', icon: IconBrandGithub },
