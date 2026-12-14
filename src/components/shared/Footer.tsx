@@ -2,7 +2,7 @@ import Link from 'next/link';
 
 export default function Footer() {
     return (
-        <div className="flex flex-col sm:flex-row items-center justify-center py-2 text-foreground-muted">
+        <footer className="flex flex-col sm:flex-row items-center justify-center py-2 text-foreground-muted">
             <span>Pas de cookies ici</span>
             <span className="hidden sm:inline-block mx-2">|</span>
             <Link
@@ -15,6 +15,6 @@ export default function Footer() {
             <span>Tous droits réservés</span>
             <span className="hidden sm:inline-block mx-2">-</span>
             <span>Cyril Fischer</span>
-        </div>
+        </footer>
     );
 }

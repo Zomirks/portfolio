@@ -18,9 +18,7 @@ const caveat = Caveat({
 
 export default function NotFound() {
     return (
-        <div
-            className={`${caveat.variable} min-h-screen flex flex-col items-center justify-center`}
-        >
+        <div className={`${caveat.variable} flex-1 flex flex-col items-center justify-center`}>
             <h1 className="text-6xl font-bold uppercase text-center">Erreur 404</h1>
             <p className="text-2xl mt-10">
                 Page <span className="sr-only">non</span>

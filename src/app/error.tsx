@@ -21,9 +21,7 @@ export default function Error({
     console.error(error.digest);
 
     return (
-        <div
-            className={`${caveat.variable} min-h-screen flex flex-col items-center justify-center`}
-        >
+        <div className={`${caveat.variable} flex-1 flex flex-col items-center justify-center`}>
             <h1 className="text-6xl font-bold uppercase text-center">Erreur 500</h1>
             <p className="text-2xl mt-10">Une erreur est survenue</p>
 

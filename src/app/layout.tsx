@@ -1,6 +1,12 @@
 import type { Metadata, Viewport } from 'next';
+
+// VERCEL
 import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
+
+// COMPONENTS
+import Header from '@/components/shared/Header';
+import Footer from '@/components/shared/Footer';
 
 import { siteConfig } from '@/config/site';
 import { Fraunces, Inter } from 'next/font/google';
@@ -93,10 +99,14 @@ export default function RootLayout({
             <body className="min-h-full flex flex-col">
                 <script
                     type="application/ld+json"
-                    dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+                    dangerouslySetInnerHTML={{
+                        __html: JSON.stringify(personJsonLd).replace(/</g, '\\u003c'),
+                    }}
                 />
 
+                <Header />
                 <main className="flex flex-1 flex-col w-full">{children}</main>
+                <Footer />
 
                 <Analytics />
                 <SpeedInsights />
