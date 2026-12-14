@@ -13,7 +13,7 @@ export default function Header() {
             </a>
 
             <div className="flex items-center space-x-6">
-                <SocialsList className="flex space-x-4" />
+                <SocialsList className="hidden sm:flex space-x-4" />
 
                 <BurgerMenu />
             </div>
