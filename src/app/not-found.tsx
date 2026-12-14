@@ -4,10 +4,9 @@ import { Caveat } from 'next/font/google';
 
 import { DotPattern } from '@/components/ui/dot-pattern';
 import { cn } from '@/lib/utils';
-import { siteConfig } from '@/config/site';
 
 export const metadata: Metadata = {
-    title: `Page non trouvée | ${siteConfig.name}`,
+    title: 'Page non trouvée',
     description: "La page que vous cherchez n'existe pas ou a été déplacée.",
     robots: { index: false },
 };

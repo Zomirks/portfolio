@@ -7,7 +7,7 @@ import { legal } from '@/config/legal';
 import { siteConfig } from '@/config/site';
 
 export const metadata: Metadata = {
-    title: `Mentions légales | ${siteConfig.name}`,
+    title: 'Mentions légales',
     description: `Éditeur, hébergeur, données personnelles et cookies du site de ${siteConfig.name}.`,
     alternates: { canonical: '/mentions-legales' },
     robots: { index: false, follow: true },
