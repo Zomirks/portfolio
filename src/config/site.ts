@@ -5,7 +5,7 @@ export const siteConfig = {
     job: 'Développeur Fullstack',
     description:
         "Développeur web depuis 2017, en PHP et JavaScript. J'ai passé 7 ans en agence web, et je développe aujourd'hui mes applications avec Laravel, React et Next.js.",
-    location: 'Strasbourg, Alsace, France',
+    location: 'Strasbourg, Grand Est, France',
     url: 'https://www.cyril-fischer.com',
     cv: {
         href: '/cv-cyril-fischer-developpeur-fullstack.pdf',
