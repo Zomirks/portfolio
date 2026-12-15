@@ -1,7 +1,6 @@
 import { siteConfig } from '@/config/site';
 import { IconChevronsDown, IconDownload } from '@tabler/icons-react';
-import { DotPattern } from '@components/ui/dot-pattern';
-import { cn } from '@/lib/utils';
+import { DotField } from '@components/ui/dot-field';
 import SocialsList from './SocialsList';
 
 export default function Hero() {
@@ -45,17 +44,7 @@ export default function Hero() {
                     <IconChevronsDown className="animate-bounce" />
                 </div>
 
-                <DotPattern
-                    glow={true}
-                    width={32}
-                    height={32}
-                    className={cn(
-                        '-z-10',
-                        'mask-[radial-gradient(400px_circle_at_center,white,transparent)]',
-                        'sm:mask-[radial-gradient(600px_circle_at_center,white,transparent)]',
-                        'md:mask-[radial-gradient(800px_circle_at_center,white,transparent)]'
-                    )}
-                />
+                <DotField className="opacity-50" />
             </div>
         </section>
     );

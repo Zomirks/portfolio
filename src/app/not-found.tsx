@@ -2,8 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Caveat } from 'next/font/google';
 
-import { DotPattern } from '@/components/ui/dot-pattern';
-import { cn } from '@/lib/utils';
+import { DotField } from '@/components/ui/dot-field';
 
 export const metadata: Metadata = {
     title: 'Page non trouvée',
@@ -52,17 +51,7 @@ export default function NotFound() {
                 Retourner à l&apos;accueil
             </Link>
 
-            <DotPattern
-                glow={true}
-                width={32}
-                height={32}
-                className={cn(
-                    '-z-10',
-                    'mask-[radial-gradient(400px_circle_at_center,white,transparent)]',
-                    'sm:mask-[radial-gradient(600px_circle_at_center,white,transparent)]',
-                    'md:mask-[radial-gradient(800px_circle_at_center,white,transparent)]'
-                )}
-            />
+            <DotField className="opacity-30" />
         </div>
     );
 }

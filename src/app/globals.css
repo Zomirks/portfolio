@@ -273,3 +273,43 @@
         transform: translateY(0);
     }
 }
+
+.dot-grid {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(
+        circle,
+        currentColor 0,
+        currentColor 0.8px,
+        transparent 1.3px
+    );
+    background-size: 32px 32px;
+    opacity: 0.3;
+}
+
+.dot-glow {
+    background-image: radial-gradient(
+        circle,
+        currentColor 0,
+        currentColor 1.6px,
+        transparent 2.6px
+    );
+    opacity: 0;
+    animation: dot-glow 5s ease-in-out infinite;
+}
+
+@keyframes dot-glow {
+    0%,
+    100% {
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .dot-glow {
+        animation: none;
+    }
+}
