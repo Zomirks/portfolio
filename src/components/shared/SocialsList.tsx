@@ -1,32 +1,32 @@
 import { siteConfig } from '@/config/site';
 import { cn } from '@/lib/utils';
-import { IconMail } from '@tabler/icons-react';
+
+// ICONS
+import { AtSignIcon } from '@components/ui/at-sign';
+import { AnimatedIconLink } from '@components/ui/animated-icon-link';
 
 export default function SocialsList({ className }: { className?: string }) {
     return (
         <div className={cn('flex', className)}>
-            <a
+            <AnimatedIconLink
+                icon={AtSignIcon}
                 href={`mailto:${siteConfig.email.user}@${siteConfig.email.domain}`}
                 aria-label="Envoyer un mail"
                 className="p-3"
-            >
-                <IconMail />
-            </a>
+            />
             {siteConfig.socials
                 .filter((social) => social.href)
                 .map((social) => {
-                    const Icon = social.icon;
                     return (
-                        <a
-                            key={social.label}
+                        <AnimatedIconLink
+                            icon={social.icon}
                             href={social.href}
+                            key={social.label}
                             aria-label={`Lien vers ${social.label}`}
-                            className="p-2"
+                            className="p-3"
                             target="_blank"
                             rel="noopener noreferrer"
-                        >
-                            <Icon />
-                        </a>
+                        />
                     );
                 })}
         </div>

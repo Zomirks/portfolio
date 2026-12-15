@@ -1,7 +1,9 @@
 import { siteConfig } from '@/config/site';
-import { IconChevronsDown, IconDownload } from '@tabler/icons-react';
+import { IconChevronsDown } from '@tabler/icons-react';
 import { DotField } from '@components/ui/dot-field';
 import SocialsList from './SocialsList';
+import { AnimatedIconLink } from '@components/ui/animated-icon-link';
+import { DownloadIcon } from '@components/ui/download';
 
 export default function Hero() {
     return (
@@ -25,16 +27,17 @@ export default function Hero() {
                             {siteConfig.description}
                         </p>
 
-                        <a
+                        <AnimatedIconLink
+                            icon={DownloadIcon}
                             href={siteConfig.cv.href}
-                            download
+                            iconSize={20}
                             target="_blank"
+                            download
                             rel="noopener noreferrer"
                             className="mt-8 inline-flex items-center gap-2 px-5 py-2.5 rounded-md border border-line-strong hover:bg-foreground hover:text-background transition-colors"
                         >
-                            <IconDownload size={20} />
                             {siteConfig.cv.label}
-                        </a>
+                        </AnimatedIconLink>
 
                         <SocialsList className="items-center justify-center space-x-6 mt-8" />
                     </div>

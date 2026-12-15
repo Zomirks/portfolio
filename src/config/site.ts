@@ -1,4 +1,5 @@
-import { IconBrandGithub, IconBrandLinkedin } from '@tabler/icons-react';
+import { LinkedinIcon } from '@components/ui/linkedin';
+import { GithubIcon } from '@components/ui/github';
 
 export const siteConfig = {
     name: 'Cyril Fischer',
@@ -21,11 +22,15 @@ export const siteConfig = {
         { label: 'Formations', href: '/#formations' },
     ],
     socials: [
-        { label: 'Github', href: 'https://github.com/Zomirks', icon: IconBrandGithub },
+        {
+            label: 'Github',
+            href: 'https://github.com/Zomirks',
+            icon: GithubIcon,
+        },
         {
             label: 'LinkedIn',
             href: 'https://www.linkedin.com/in/cyril-fischer/',
-            icon: IconBrandLinkedin,
+            icon: LinkedinIcon,
         },
     ],
     bio: [
