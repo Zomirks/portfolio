@@ -4,7 +4,7 @@ export const siteConfig = {
     name: 'Cyril Fischer',
     job: 'Développeur Fullstack',
     description:
-        "Développeur web depuis 2017, en PHP et JavaScript. J'ai passé 7 ans en agence web, et je développe aujourd'hui mes applications avec Laravel, React et Next.js.",
+        'Je développe des applications web avec Laravel et React, après 7 ans passés à créer des sites et des outils en PHP dans une agence à Strasbourg.',
     location: 'Strasbourg, Grand Est, France',
     url: 'https://www.cyril-fischer.com',
     cv: {
@@ -30,7 +30,7 @@ export const siteConfig = {
     ],
     bio: [
         "Pendant 7 ans chez Animaweb, une agence web, j'ai conçu seul l'ERP interne de l'agence en CakePHP, puis je l'ai migré vers Laravel alors qu'il était en production. J'y ai aussi livré une trentaine de sites WordPress et WooCommerce sur mesure, des boutiques sur notre CMS e-commerce maison ainsi que 2 boutiques PrestaShop.",
-        "Depuis 2025, je développe mes propres applications en React, TypeScript et Next.js, ou en Laravel avec Inertia, avec des tests unitaires et un déploiement automatique. Je cherche maintenant à faire évoluer une application sur la durée, au sein d'une équipe de développement.",
+        "Je continue à développer mes propres applications avec Laravel, et avec React et Next.js depuis 2025, avec des tests unitaires et un déploiement automatique grâce à GitHub Actions. Je cherche maintenant à faire évoluer une application sur la durée, au sein d'une équipe de développement.",
     ],
     skills: [
         'PHP',
