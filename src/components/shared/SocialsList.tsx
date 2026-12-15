@@ -1,11 +1,17 @@
 import { siteConfig } from '@/config/site';
 import { cn } from '@/lib/utils';
-import MailLink from './MailLink';
+import { IconMail } from '@tabler/icons-react';
 
 export default function SocialsList({ className }: { className?: string }) {
     return (
         <div className={cn('flex', className)}>
-            <MailLink />
+            <a
+                href={`mailto:${siteConfig.email.user}@${siteConfig.email.domain}`}
+                aria-label="Envoyer un mail"
+                className="p-3"
+            >
+                <IconMail />
+            </a>
             {siteConfig.socials
                 .filter((social) => social.href)
                 .map((social) => {
