@@ -10,7 +10,7 @@ import Link from 'next/link';
 export function BurgerMenu() {
     return (
         <Dialog.Root>
-            <Dialog.Trigger className="p-2 cursor-pointer" aria-label="Ouvrir le menu">
+            <Dialog.Trigger className="p-3 cursor-pointer" aria-label="Ouvrir le menu">
                 <IconMenu />
             </Dialog.Trigger>
 
@@ -34,7 +34,7 @@ export function BurgerMenu() {
                             </Link>
                         </Dialog.Close>
 
-                        <Dialog.Close className="p-2 cursor-pointer" aria-label="Fermer le menu">
+                        <Dialog.Close className="p-3 cursor-pointer" aria-label="Fermer le menu">
                             <IconX />
                         </Dialog.Close>
                     </div>
