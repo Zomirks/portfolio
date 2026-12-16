@@ -20,7 +20,6 @@ const fraunces = Fraunces({
 
 const inter = Inter({
     variable: '--font-inter',
-    style: ['normal', 'italic'],
     subsets: ['latin'],
 });
 

@@ -31,7 +31,8 @@ export default function About() {
                             <Image
                                 src={me}
                                 alt={siteConfig.name}
-                                className="w-64 h-64 rounded-full object-cover grayscale hover:grayscale-0 transition-all duration-500"
+                                sizes="16rem"
+                                className="w-64 h-64 rounded-full object-cover grayscale hover:grayscale-0 transition-[filter] duration-500"
                                 placeholder="blur"
                             />
                         </div>
