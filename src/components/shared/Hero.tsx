@@ -17,7 +17,7 @@ export default function Hero() {
                         <h1 className="mb-6">
                             <span className="block text-2xl sm:text-3xl md:text-4xl">
                                 Cyril <strong className="uppercase">Fischer</strong>
-                            </span>
+                            </span>{' '}
                             <span className="block text-5xl sm:text-6xl md:text-7xl lg:text-8xl leading-tight tracking-tight font-extrabold">
                                 {siteConfig.job}
                             </span>
