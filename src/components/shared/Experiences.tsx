@@ -10,7 +10,7 @@ export default function Experiences() {
 
     return (
         <section id="experiences" className="container mx-auto px-10 py-24 scroll-mt-20">
-            <h3 className="section-title text-center sm:text-left">Expériences Professionnelles</h3>
+            <h2 className="section-title text-center sm:text-left">Expériences Professionnelles</h2>
 
             <ul className="relative mt-10 space-y-14 border-l border-line pl-6 md:mt-14 md:space-y-20 md:pl-12">
                 {sorted.map((exp: Experience, i) => {
@@ -34,9 +34,9 @@ export default function Experiences() {
                             </p>
 
                             <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-2">
-                                <h4 className="font-inter text-xl leading-snug md:text-2xl">
+                                <h3 className="font-inter text-xl leading-snug md:text-2xl">
                                     {exp.title}
-                                </h4>
+                                </h3>
                                 <span className="rounded-sm border border-line-strong px-2 py-0.5 text-xs tracking-wider text-foreground-muted uppercase">
                                     {exp.type}
                                 </span>

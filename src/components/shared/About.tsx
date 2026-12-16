@@ -12,7 +12,7 @@ export default function About() {
         >
             <div className="panel-header">
                 <div className="notch-title">
-                    <h3>À propos</h3>
+                    <h2>À propos</h2>
                 </div>
                 <div className="notch-roof" />
             </div>
