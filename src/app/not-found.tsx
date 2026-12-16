@@ -13,6 +13,7 @@ export const metadata: Metadata = {
 const caveat = Caveat({
     variable: '--font-caveat',
     subsets: ['latin'],
+    preload: false,
 });
 
 export default function NotFound() {

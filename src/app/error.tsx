@@ -8,6 +8,7 @@ import { DotField } from '@components/ui/dot-field';
 const caveat = Caveat({
     variable: '--font-caveat',
     subsets: ['latin'],
+    preload: false,
 });
 
 export default function Error({
