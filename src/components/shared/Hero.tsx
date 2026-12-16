@@ -9,9 +9,9 @@ export default function Hero() {
     return (
         <section
             id="top"
-            className="relative min-h-dvh flex items-center justify-center overflow-hidden"
+            className="relative min-h-svh flex items-center justify-center overflow-hidden"
         >
-            <div className="relative flex flex-col w-full h-full min-h-dvh px-6 py-8">
+            <div className="relative flex flex-col w-full h-full min-h-svh px-6 py-8">
                 <div className="relative flex flex-col flex-1 items-center justify-center space-x-6 w-full">
                     <div className="text-center">
                         <h1 className="mb-6">
