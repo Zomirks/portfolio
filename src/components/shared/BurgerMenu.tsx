@@ -5,11 +5,12 @@ import { IconMenu, IconX } from '@tabler/icons-react';
 import { siteConfig } from '@/config/site';
 import SocialsList from '@/components/shared/SocialsList';
 import { Logo } from '@/components/ui/logo';
+import Link from 'next/link';
 
 export function BurgerMenu() {
     return (
         <Dialog.Root>
-            <Dialog.Trigger className="p-2 cursor-pointer" aria-label="Ouvrir le menu">
+            <Dialog.Trigger className="p-3 cursor-pointer" aria-label="Ouvrir le menu">
                 <IconMenu />
             </Dialog.Trigger>
 
@@ -23,13 +24,17 @@ export function BurgerMenu() {
 
                     <div className="flex items-center justify-between p-4">
                         <Dialog.Close asChild>
-                            <a href="#top" className="flex items-center">
+                            <Link
+                                href="/#top"
+                                onClick={() => window.scrollTo({ top: 0 })}
+                                className="flex items-center"
+                            >
                                 <Logo className="size-10 mr-4" />
                                 <div className="font-fraunces text-xl">{siteConfig.name}</div>
-                            </a>
+                            </Link>
                         </Dialog.Close>
 
-                        <Dialog.Close className="p-2 cursor-pointer" aria-label="Fermer le menu">
+                        <Dialog.Close className="p-3 cursor-pointer" aria-label="Fermer le menu">
                             <IconX />
                         </Dialog.Close>
                     </div>

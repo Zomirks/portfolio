@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# cyril-fischer.com
 
-## Getting Started
+Source of my personal site, [cyril-fischer.com](https://www.cyril-fischer.com). It is a one-page portfolio in French: who I am, my work experience, my education and my CV to download, plus a legal notice page.
 
-First, run the development server:
+## Stack
+
+- Next.js 16 (App Router, static pages, React Compiler)
+- React 19 and TypeScript
+- Tailwind CSS 4, with my own colour tokens
+- Radix UI for the menu, Motion for the scroll animations
+- Vitest and Testing Library
+- ESLint, Prettier, and Husky with lint-staged before each commit
+- GitHub Actions for the checks, Vercel for hosting
+
+## Run it locally
+
+You need Node.js 24 and pnpm 12.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+pnpm install
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The site runs on [localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command           | What it does                      |
+| ----------------- | --------------------------------- |
+| `pnpm dev`        | Development server                |
+| `pnpm build`      | Production build                  |
+| `pnpm start`      | Serves the production build       |
+| `pnpm test`       | Tests in watch mode               |
+| `pnpm lint`       | ESLint                            |
+| `pnpm type-check` | Route types, then TypeScript      |
+| `pnpm format`     | Formats the code with Prettier    |
+| `pnpm validate`   | Lint, type check and format check |
 
-## Learn More
+## Project layout
 
-To learn more about Next.js, take a look at the following resources:
+```text
+src/
+  app/          pages, metadata, sitemap, robots
+  components/   page sections (shared) and UI pieces (ui)
+  config/       all the content of the site
+  lib/          small helpers
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+There is no database: texts, experiences and education are typed objects in `src/config`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## CI and deployment
 
-## Deploy on Vercel
+Every push and pull request on `main` and `dev` runs the format check, lint, type check and tests. Vercel builds a preview for each branch and deploys `main` to production.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Rights
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The code is here to be read. The texts, photos and logo are mine: please ask before reusing them.

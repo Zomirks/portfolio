@@ -2,12 +2,10 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Caveat } from 'next/font/google';
 
-import { DotPattern } from '@/components/ui/dot-pattern';
-import { cn } from '@/lib/utils';
-import { siteConfig } from '@/config/site';
+import { DotField } from '@/components/ui/dot-field';
 
 export const metadata: Metadata = {
-    title: `Page non trouvée | ${siteConfig.name}`,
+    title: 'Page non trouvée',
     description: "La page que vous cherchez n'existe pas ou a été déplacée.",
     robots: { index: false },
 };
@@ -15,13 +13,12 @@ export const metadata: Metadata = {
 const caveat = Caveat({
     variable: '--font-caveat',
     subsets: ['latin'],
+    preload: false,
 });
 
 export default function NotFound() {
     return (
-        <div
-            className={`${caveat.variable} min-h-screen flex flex-col items-center justify-center`}
-        >
+        <div className={`${caveat.variable} flex-1 flex flex-col items-center justify-center`}>
             <h1 className="text-6xl font-bold uppercase text-center">Erreur 404</h1>
             <p className="text-2xl mt-10">
                 Page <span className="sr-only">non</span>
@@ -55,17 +52,7 @@ export default function NotFound() {
                 Retourner à l&apos;accueil
             </Link>
 
-            <DotPattern
-                glow={true}
-                width={32}
-                height={32}
-                className={cn(
-                    '-z-10',
-                    'mask-[radial-gradient(400px_circle_at_center,white,transparent)]',
-                    'sm:mask-[radial-gradient(600px_circle_at_center,white,transparent)]',
-                    'md:mask-[radial-gradient(800px_circle_at_center,white,transparent)]'
-                )}
-            />
+            <DotField className="opacity-30" />
         </div>
     );
 }

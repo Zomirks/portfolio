@@ -1,6 +1,12 @@
 import type { Metadata, Viewport } from 'next';
+
+// VERCEL
 import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
+
+// COMPONENTS
+import Header from '@/components/shared/Header';
+import Footer from '@/components/shared/Footer';
 
 import { siteConfig } from '@/config/site';
 import { Fraunces, Inter } from 'next/font/google';
@@ -17,13 +23,18 @@ const inter = Inter({
     subsets: ['latin'],
 });
 
+const title = `${siteConfig.name} | Développeur fullstack Laravel et React à Strasbourg`;
+
 export const metadata: Metadata = {
-    title: `${siteConfig.name} | ${siteConfig.job}`,
+    title: {
+        default: title,
+        template: `%s | ${siteConfig.name}`,
+    },
     description: siteConfig.description,
     metadataBase: new URL(siteConfig.url),
     alternates: { canonical: '/' },
     openGraph: {
-        title: `${siteConfig.name} | ${siteConfig.job}`,
+        title,
         type: 'website',
         locale: 'fr_FR',
         url: siteConfig.url,
@@ -32,7 +43,7 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: 'summary_large_image',
-        title: `${siteConfig.name} | ${siteConfig.job}`,
+        title,
         description: siteConfig.description,
     },
     authors: [{ name: siteConfig.name, url: siteConfig.url }],
@@ -88,10 +99,14 @@ export default function RootLayout({
             <body className="min-h-full flex flex-col">
                 <script
                     type="application/ld+json"
-                    dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+                    dangerouslySetInnerHTML={{
+                        __html: JSON.stringify(personJsonLd).replace(/</g, '\\u003c'),
+                    }}
                 />
 
+                <Header />
                 <main className="flex flex-1 flex-col w-full">{children}</main>
+                <Footer />
 
                 <Analytics />
                 <SpeedInsights />

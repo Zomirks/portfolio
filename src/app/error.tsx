@@ -3,12 +3,12 @@
 import Link from 'next/link';
 import { Caveat } from 'next/font/google';
 
-import { DotPattern } from '@/components/ui/dot-pattern';
-import { cn } from '@/lib/utils';
+import { DotField } from '@components/ui/dot-field';
 
 const caveat = Caveat({
     variable: '--font-caveat',
     subsets: ['latin'],
+    preload: false,
 });
 
 export default function Error({
@@ -21,9 +21,7 @@ export default function Error({
     console.error(error.digest);
 
     return (
-        <div
-            className={`${caveat.variable} min-h-screen flex flex-col items-center justify-center`}
-        >
+        <div className={`${caveat.variable} flex-1 flex flex-col items-center justify-center`}>
             <h1 className="text-6xl font-bold uppercase text-center">Erreur 500</h1>
             <p className="text-2xl mt-10">Une erreur est survenue</p>
 
@@ -46,17 +44,7 @@ export default function Error({
                 </Link>
             </div>
 
-            <DotPattern
-                glow={true}
-                width={32}
-                height={32}
-                className={cn(
-                    '-z-10',
-                    'mask-[radial-gradient(400px_circle_at_center,white,transparent)]',
-                    'sm:mask-[radial-gradient(600px_circle_at_center,white,transparent)]',
-                    'md:mask-[radial-gradient(800px_circle_at_center,white,transparent)]'
-                )}
-            />
+            <DotField className="opacity-30" />
         </div>
     );
 }
