@@ -9,12 +9,12 @@ Source of my personal site, [cyril-fischer.com](https://www.cyril-fischer.com). 
 - Tailwind CSS 4, with my own colour tokens
 - Radix UI for the menu, Motion for the scroll animations
 - Vitest and Testing Library
-- ESLint, Prettier, and Husky with lint-staged before each commit
+- Vite+ (Oxlint and Oxfmt), and Husky with lint-staged before each commit
 - GitHub Actions for the checks, Vercel for hosting
 
 ## Run it locally
 
-You need Node.js 24 and pnpm 12.
+You need Node.js 26 and pnpm 12.
 
 ```bash
 pnpm install
@@ -31,9 +31,9 @@ The site runs on [localhost:3000](http://localhost:3000).
 | `pnpm build`      | Production build                  |
 | `pnpm start`      | Serves the production build       |
 | `pnpm test`       | Tests in watch mode               |
-| `pnpm lint`       | ESLint                            |
+| `pnpm lint`       | Oxlint, through Vite+             |
 | `pnpm type-check` | Route types, then TypeScript      |
-| `pnpm format`     | Formats the code with Prettier    |
+| `pnpm format`     | Formats the code with Oxfmt       |
 | `pnpm validate`   | Lint, type check and format check |
 
 ## Project layout
