@@ -6,6 +6,9 @@ on:
     pull_request:
         branches: [main, dev]
 
+permissions:
+    contents: read
+
 jobs:
     ci:
         name: Lint, Type-check & Test
@@ -14,26 +17,16 @@ jobs:
             - name: Checkout
               uses: actions/checkout@v7
 
-            - name: Setup pnpm
-              uses: pnpm/action-setup@v6
-
-            - name: Setup Node.js
-              uses: actions/setup-node@v7
+            - name: Setup Vite+
+              uses: voidzero-dev/setup-vp@v1.23.3
               with:
-                  node-version: 24
-                  cache: 'pnpm'
-
-            - name: Install dependencies
-              run: pnpm install --frozen-lockfile
-
-            - name: Check formatting
-              run: pnpm format:check
-
-            - name: Lint
-              run: pnpm lint
+                  cache: true
 
             - name: Type check
-              run: pnpm type-check
+              run: vp run type-check
+
+            - name: Format, lint and types
+              run: vp check
 
             - name: Run tests
-              run: pnpm test --run
+              run: vp test
