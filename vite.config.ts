@@ -170,6 +170,10 @@ export default defineConfig({
         globals: true,
         setupFiles: './vitest.setup.ts',
     },
+    staged: {
+        '*.{ts,tsx}': ['vp fmt', 'vp lint --max-warnings 0'],
+        '*.{js,mjs,json,css,md}': 'vp fmt',
+    },
     fmt: {
         semi: true,
         singleQuote: true,

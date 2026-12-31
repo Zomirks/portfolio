@@ -9,7 +9,7 @@ Source of my personal site, [cyril-fischer.com](https://www.cyril-fischer.com). 
 - Tailwind CSS 4, with my own colour tokens
 - Radix UI for the menu, Motion for the scroll animations
 - Vitest and Testing Library
-- Vite+ (Oxlint and Oxfmt), and Husky with lint-staged before each commit
+- Vite+: Oxlint, Oxfmt and the pre-commit hook
 - GitHub Actions for the checks, Vercel for hosting
 
 ## Run it locally
